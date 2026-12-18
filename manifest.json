@@ -1,0 +1,13 @@
+{
+  "id": "multimodal-transit",
+  "name": "Otaku's Bus Mod",
+  "version": "1.0.0",
+  "description": "Build a complete bus network in Subway Builder with 12 bus types, dedicated bus lanes, exclusive busways, trolleybus corridors, expanded stations, realistic cost estimates and four experimental rail and guideway modes.",
+  "author": {
+    "name": "Multimodal Transit Project"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "subway-builder": ">=1.8.3"
+  }
+}
