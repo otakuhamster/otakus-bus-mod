@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Build a complete bus network in Subway Builder with 12 bus types, dedicated bus lanes, exclusive busways, trolleybus corridors, seven bus station categories and realistic cost estimates.",
   "author": {
-    "name": "Multimodal Transit Project"
+    "name": "Otaku"
   },
   "main": "index.js",
   "dependencies": {
