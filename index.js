@@ -196,7 +196,7 @@
       };
       return result;
     }
-    window.MultimodalTransitNative={version:VERSION,getReport};
+    window.OtakuTransitNative={version:VERSION,getReport};
     console.info(TAG,JSON.stringify(report,null,2));
     try{
       api.ui?.showNotification?.(
