@@ -1,0 +1,49 @@
+# Otaku's Bus Mod — Version 1.0
+
+**Build beyond the subway.**
+
+Otaku's Bus Mod expands Subway Builder into a more comprehensive urban transportation experience, introducing an extensive bus fleet, dedicated bus infrastructure, expanded station options and additional transportation modes.
+
+Build anything from a small neighborhood shuttle network to a citywide bus rapid transit system inspired by real-world American transit networks.
+
+### Features
+
+**Expanded Bus Fleet**
+- 12 unique bus types
+- Standard, articulated and bi-articulated buses
+- Double-decker and battery-electric buses
+- Standard and articulated trolleybuses
+- Shuttle, 30-foot transit and coach buses
+
+**Bus Infrastructure**
+- Normal roads
+- Dedicated bus lanes
+- Exclusive busways
+- Electrified trolleybus corridors
+- Elevated and underground construction cost adjustments
+
+**Expanded Stations**
+- 10 station categories
+- Local and sheltered bus stops
+- Express bus stops
+- LA Metro G Line-inspired BRT platforms
+- Transit centers and regional transportation hubs
+
+**Realistic Transit Economics**
+- Real-world-inspired vehicle purchase prices
+- Vehicle operating and maintenance expenses
+- Station maintenance costs
+- Affordable surface transportation infrastructure
+- Higher construction costs for tunnels and elevated structures
+
+**Additional Transportation Modes**
+- Streetcars
+- Light rail
+- Automated people movers
+- Monorails
+
+Designed to complement existing subway networks, Otaku's Bus Mod gives players more ways to connect neighborhoods, serve suburban communities and develop integrated public transportation systems.
+
+**More vehicles. More connections. More possibilities.**
+
+This is an experimental first public release using Subway Builder's native modding API. Certain operational and visual features remain subject to the game's simulation limitations.
